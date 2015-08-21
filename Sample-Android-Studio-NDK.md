@@ -7,7 +7,7 @@
 
 > distributionUrl=https\://services.gradle.org/distributions/gradle-2.5-all.zip
 
-#### Project :
+#### build.gradle Project :
  
 > dependencies {
 
@@ -17,7 +17,7 @@
 
 >   }     
         
-#### Module :
+#### build.gradle Module :
 > apply plugin: 'com.android.model.application'
 
 > model {
